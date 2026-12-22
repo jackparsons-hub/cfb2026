@@ -20,7 +20,7 @@ con <- dbConnect(
   host = Sys.getenv("PGHOST", "localhost"),
   dbname = Sys.getenv("PGDATABASE", ""),
   user = Sys.getenv("PGUSER", ""),
-  password = Sys.getenv("PGPASSWORD", psswrd )
+  password = Sys.getenv("PGPASSWORD",  )
 )
 
 stats <- dbGetQuery(con, "
