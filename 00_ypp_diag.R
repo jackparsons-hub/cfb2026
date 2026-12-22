@@ -119,11 +119,11 @@ write.csv(team_plot_def_data_p5,"team_plot_p4_def_ypp_week3.csv")
 
 con <- dbConnect(
   RPostgres::Postgres(),
-  dbname = "tsdb",
-  host = "localhost",
-  port = 5432,
-  user = "jack",
-  password = "StCroixRiver"
+  dbname = "",
+  host = "",
+  port = ,
+  user = "",
+  password = ""
 )
 
 dbExecute(con, "SET search_path TO cfb2026, public;")
