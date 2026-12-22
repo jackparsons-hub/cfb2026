@@ -16,8 +16,8 @@ library(corrr);
 library(tseries)
 
 con <- dbConnect(RPostgres::Postgres(),
-                  host = Sys.getenv("PGHOST","localhost"), dbname = Sys.getenv("PGDATABASE","tsdb"),
-                  user = Sys.getenv("PGUSER","jack"), password = Sys.getenv("PASSWORD","StCroixRiver"))
+                  host = Sys.getenv("PGHOST","localhost"), dbname = Sys.getenv("PGDATABASE",""),
+                  user = Sys.getenv("PGUSER",""), password = Sys.getenv("PASSWORD",""))
 
 feat <- dbGetQuery(con, "SELECT * FROM cfb2026.v_game_features WHERE actual_spread IS NOT NULL;")
 dbDisconnect(con)
